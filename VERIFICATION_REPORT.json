@@ -1,11 +1,11 @@
 {
   "catalog": "awesome-claude-videos",
-  "checked_utc": "2026-12-28T14:37:19+00:00",
+  "checked_utc": "2026-12-28T15:26:17+00:00",
   "entry_count": 26,
   "schema_errors": [],
   "readme_errors": [],
-  "live_checked": 26,
-  "live_passed": 26,
+  "live_checked": 0,
+  "live_passed": 0,
   "live_failures": [],
   "ok": true
 }

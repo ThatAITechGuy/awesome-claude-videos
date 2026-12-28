@@ -6,8 +6,9 @@
   "ecosystem": "Claude & Claude Code (Opus / Fable)",
   "domain": "video",
   "verified_date": "2026-12-28",
-  "verified_utc": "2026-12-28T14:29:18+00:00",
+  "verified_utc": "2026-12-28T15:21:12+00:00",
   "entry_count": 26,
+  "showcase_count": 5,
   "entries": [
     {
       "repo": "zhuyansen/awesome-claude-video-skills",
@@ -19,7 +20,7 @@
         "Security-Graded",
         "Skills"
       ],
-      "stars": 4417,
+      "stars": 4421,
       "forks": 443,
       "language": "Multi",
       "license": "NOASSERTION",
@@ -395,7 +396,7 @@
       "forks": 0,
       "language": "HTML",
       "license": "Unspecified",
-      "pushed_at": "2026-12-28T01:29:01Z",
+      "pushed_at": "2026-12-28T15:17:57Z",
       "verified_http_200": true
     },
     {
@@ -412,7 +413,7 @@
       "forks": 0,
       "language": "Python",
       "license": "MIT",
-      "pushed_at": "2026-12-28T01:29:06Z",
+      "pushed_at": "2026-12-28T14:37:00Z",
       "verified_http_200": true
     },
     {
