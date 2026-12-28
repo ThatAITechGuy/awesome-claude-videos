@@ -1,0 +1,467 @@
+{
+  "name": "awesome-claude-videos",
+  "owner": "ThatAITechGuy",
+  "title": "Awesome Claude Videos",
+  "tagline": "Curated, live-verified Claude & Claude Code videos, Remotion production pipelines, Opus/Fable code-rendered films, editing MCPs, and cinema QA guardrails.",
+  "ecosystem": "Claude & Claude Code (Opus / Fable)",
+  "domain": "video",
+  "verified_date": "2026-12-28",
+  "verified_utc": "2026-12-28T14:29:18+00:00",
+  "entry_count": 26,
+  "entries": [
+    {
+      "repo": "zhuyansen/awesome-claude-video-skills",
+      "url": "https://github.com/zhuyansen/awesome-claude-video-skills",
+      "category": "Flagship Showcases & Curated Video Collections",
+      "summary": "180 security-graded open-source skills and toolkits enabling Claude Code and Codex to produce video.",
+      "tags": [
+        "180 Repos",
+        "Security-Graded",
+        "Skills"
+      ],
+      "stars": 4417,
+      "forks": 443,
+      "language": "Multi",
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-27T14:41:14Z",
+      "verified_http_200": true
+    },
+    {
+      "repo": "fengyiqicoder/awesome-fable-5.2",
+      "url": "https://github.com/fengyiqicoder/awesome-fable-5.2",
+      "category": "Flagship Showcases & Curated Video Collections",
+      "summary": "309 live 3D worlds, interactive animations, and creative coding showcases built with Claude Fable 5.2.",
+      "tags": [
+        "3D Worlds",
+        "Live Demos"
+      ],
+      "stars": 2750,
+      "forks": 176,
+      "language": "Multi",
+      "license": "CC0-1.0",
+      "pushed_at": "2026-12-12T01:42:37Z",
+      "verified_http_200": true
+    },
+    {
+      "repo": "opusvideo/awesome-claude-video",
+      "url": "https://github.com/opusvideo/awesome-claude-video",
+      "category": "Flagship Showcases & Curated Video Collections",
+      "summary": "Curated collection of Claude Opus 5.5 videos, animations, original creator posts, prompts, and workflows.",
+      "tags": [
+        "Opus 5.5",
+        "Prompts"
+      ],
+      "stars": 263,
+      "forks": 19,
+      "language": "Multi",
+      "license": "Unspecified",
+      "pushed_at": "2026-10-26T02:52:52Z",
+      "verified_http_200": true
+    },
+    {
+      "repo": "BubbleBrainBB/awesome-fable-5.2",
+      "url": "https://github.com/BubbleBrainBB/awesome-fable-5.2",
+      "category": "Flagship Showcases & Curated Video Collections",
+      "summary": "Pictures and short films computed entirely by code authored by Claude Fable 5.2.",
+      "tags": [
+        "Code Films",
+        "Generative"
+      ],
+      "stars": 157,
+      "forks": 24,
+      "language": "C++",
+      "license": "Unspecified",
+      "pushed_at": "2026-11-22T08:57:28Z",
+      "verified_http_200": true
+    },
+    {
+      "repo": "xianyu110/awesome-claude-opus-5.5",
+      "url": "https://github.com/xianyu110/awesome-claude-opus-5.5",
+      "category": "Flagship Showcases & Curated Video Collections",
+      "summary": "149 featured visual demos plus a 1,019-entry catalog of Claude Opus 5.5 videos, 3D scenes, and games.",
+      "tags": [
+        "Visual Catalog",
+        "3D",
+        "Prompts"
+      ],
+      "stars": 149,
+      "forks": 13,
+      "language": "HTML",
+      "license": "MIT",
+      "pushed_at": "2026-12-28T07:44:03Z",
+      "verified_http_200": true
+    },
+    {
+      "repo": "yihui-dev/awesome-fable5-5-videos",
+      "url": "https://github.com/yihui-dev/awesome-fable5-5-videos",
+      "category": "Flagship Showcases & Curated Video Collections",
+      "summary": "Growing gallery of Claude Fable 5.5 code-rendered videos paired with creator prompts.",
+      "tags": [
+        "Fable 5.5",
+        "Prompts"
+      ],
+      "stars": 107,
+      "forks": 12,
+      "language": "Multi",
+      "license": "MIT",
+      "pushed_at": "2026-12-28T06:51:09Z",
+      "verified_http_200": true
+    },
+    {
+      "repo": "flowith-ai/awesome-claude-opus-5.6",
+      "url": "https://github.com/flowith-ai/awesome-claude-opus-5.6",
+      "category": "Flagship Showcases & Curated Video Collections",
+      "summary": "Checked showcase of films in code, 3D animations, games, and UI built with Claude Opus 5.6.",
+      "tags": [
+        "Opus 5.6",
+        "Verified"
+      ],
+      "stars": 64,
+      "forks": 8,
+      "language": "JavaScript",
+      "license": "CC0-1.0",
+      "pushed_at": "2026-12-27T15:25:58Z",
+      "verified_http_200": true
+    },
+    {
+      "repo": "yihui-dev/awesome-fable5-2-videos",
+      "url": "https://github.com/yihui-dev/awesome-fable5-2-videos",
+      "category": "Flagship Showcases & Curated Video Collections",
+      "summary": "Curated Claude Fable 5.2 motion studies and short videos with copyable prompts.",
+      "tags": [
+        "Fable 5.2",
+        "Motion"
+      ],
+      "stars": 32,
+      "forks": 2,
+      "language": "Multi",
+      "license": "MIT",
+      "pushed_at": "2026-12-28T06:51:01Z",
+      "verified_http_200": true
+    },
+    {
+      "repo": "sandbase-lab/awesome-opus-5.5",
+      "url": "https://github.com/sandbase-lab/awesome-opus-5.5",
+      "category": "Flagship Showcases & Curated Video Collections",
+      "summary": "Curated Three.js, Canvas, and programmatic videos built with Claude Opus 5.5.",
+      "tags": [
+        "Three.js",
+        "Canvas"
+      ],
+      "stars": 24,
+      "forks": 2,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-08T22:26:07Z",
+      "verified_http_200": true
+    },
+    {
+      "repo": "OasisAtlas/awesome-claude-opus-5.5-video",
+      "url": "https://github.com/OasisAtlas/awesome-claude-opus-5.5-video",
+      "category": "Flagship Showcases & Curated Video Collections",
+      "summary": "245 Claude Opus 5.5 video and animation examples organized across 24 distinct visual styles.",
+      "tags": [
+        "24 Styles",
+        "Examples"
+      ],
+      "stars": 10,
+      "forks": 1,
+      "language": "Python",
+      "license": "Unspecified",
+      "pushed_at": "2026-10-29T07:58:26Z",
+      "verified_http_200": true
+    },
+    {
+      "repo": "sunsiyuan/awesome-claude-video-styles",
+      "url": "https://github.com/sunsiyuan/awesome-claude-video-styles",
+      "category": "Flagship Showcases & Curated Video Collections",
+      "summary": "100+ video visual styles for Claude Code (Linear launches, Kurzgesagt explainers, crawls) with samples & prompts.",
+      "tags": [
+        "100+ Styles",
+        "Prompts"
+      ],
+      "stars": 4,
+      "forks": 0,
+      "language": "Python",
+      "license": "NOASSERTION",
+      "pushed_at": "2026-10-25T06:16:53Z",
+      "verified_http_200": true
+    },
+    {
+      "repo": "soyenriquerocha/editor-pro-max",
+      "url": "https://github.com/soyenriquerocha/editor-pro-max",
+      "category": "Remotion + Claude Code Production Pipelines",
+      "summary": "Natural-language Remotion + Claude Code MP4 studio featuring 25 components, 9 templates, and 7 production skills.",
+      "tags": [
+        "Remotion",
+        "Studio",
+        "Templates"
+      ],
+      "stars": 329,
+      "forks": 132,
+      "language": "TypeScript",
+      "license": "NOASSERTION",
+      "pushed_at": "2026-12-10T06:15:39Z",
+      "verified_http_200": true
+    },
+    {
+      "repo": "remotion-dev/claude-code-plugin",
+      "url": "https://github.com/remotion-dev/claude-code-plugin",
+      "category": "Remotion + Claude Code Production Pipelines",
+      "summary": "Official Remotion Agent Skills plugin for Claude Code.",
+      "tags": [
+        "Official",
+        "Remotion",
+        "Plugin"
+      ],
+      "stars": 156,
+      "forks": 46,
+      "language": "Multi",
+      "license": "Unspecified",
+      "pushed_at": "2026-12-16T11:39:06Z",
+      "verified_http_200": true
+    },
+    {
+      "repo": "sub-level/marketing-videos",
+      "url": "https://github.com/sub-level/marketing-videos",
+      "category": "Remotion + Claude Code Production Pipelines",
+      "summary": "Remotion + Claude Code skills and footage pipeline powering real SaaS launch films.",
+      "tags": [
+        "Launch Films",
+        "Remotion"
+      ],
+      "stars": 131,
+      "forks": 19,
+      "language": "TypeScript",
+      "license": "MIT",
+      "pushed_at": "2026-10-07T03:39:23Z",
+      "verified_http_200": true
+    },
+    {
+      "repo": "naveen-annam/creativly.ai-brand-video-remotion",
+      "url": "https://github.com/naveen-annam/creativly.ai-brand-video-remotion",
+      "category": "Remotion + Claude Code Production Pipelines",
+      "summary": "Full 17-scene, 13-transition brand film (12,000+ lines of React) built with Remotion + Claude Code.",
+      "tags": [
+        "Case Study",
+        "17 Scenes"
+      ],
+      "stars": 101,
+      "forks": 28,
+      "language": "TypeScript",
+      "license": "MIT",
+      "pushed_at": "2026-02-21T13:15:00Z",
+      "verified_http_200": true
+    },
+    {
+      "repo": "JJenglert1/remotion-claude-video",
+      "url": "https://github.com/JJenglert1/remotion-claude-video",
+      "category": "Remotion + Claude Code Production Pipelines",
+      "summary": "Reproducible Remotion + Claude Code programmatic video pipeline.",
+      "tags": [
+        "Remotion",
+        "Pipeline"
+      ],
+      "stars": 53,
+      "forks": 9,
+      "language": "Python",
+      "license": "Unspecified",
+      "pushed_at": "2026-02-03T16:43:25Z",
+      "verified_http_200": true
+    },
+    {
+      "repo": "meetmati-ai/MATI-teaser",
+      "url": "https://github.com/meetmati-ai/MATI-teaser",
+      "category": "Remotion + Claude Code Production Pipelines",
+      "summary": "88-second forkable startup launch video built with Remotion + Claude Code \u2014 zero After Effects required.",
+      "tags": [
+        "88s Teaser",
+        "Forkable"
+      ],
+      "stars": 7,
+      "forks": 1,
+      "language": "TypeScript",
+      "license": "Unspecified",
+      "pushed_at": "2026-05-13T12:25:38Z",
+      "verified_http_200": true
+    },
+    {
+      "repo": "phamthanhnghia/remotion-agent-skills",
+      "url": "https://github.com/phamthanhnghia/remotion-agent-skills",
+      "category": "Remotion + Claude Code Production Pipelines",
+      "summary": "Programmatic video creation agent skills suite for Remotion modeled on HyperFrames.",
+      "tags": [
+        "Agent Skills",
+        "HyperFrames"
+      ],
+      "stars": 3,
+      "forks": 1,
+      "language": "Multi",
+      "license": "Unspecified",
+      "pushed_at": "2026-07-23T03:54:00Z",
+      "verified_http_200": true
+    },
+    {
+      "repo": "leodavincs/kurgu",
+      "url": "https://github.com/leodavincs/kurgu",
+      "category": "Code-to-Film Editors, Virtual Clocks & Footage Editing MCPs",
+      "summary": "Local, open-source Premiere-style editor built for directing Claude Code and Codex programmatic videos.",
+      "tags": [
+        "Timeline Editor",
+        "Local"
+      ],
+      "stars": 16,
+      "forks": 4,
+      "language": "Python",
+      "license": "MIT",
+      "pushed_at": "2026-11-10T15:58:30Z",
+      "verified_http_200": true
+    },
+    {
+      "repo": "samuelstroschein/opus-video-generator",
+      "url": "https://github.com/samuelstroschein/opus-video-generator",
+      "category": "Code-to-Film Editors, Virtual Clocks & Footage Editing MCPs",
+      "summary": "Browser-based launch video generator powered by Claude Opus 5.5 (`npx opus-video-generator`).",
+      "tags": [
+        "CLI/Web",
+        "Opus 5.5"
+      ],
+      "stars": 5,
+      "forks": 0,
+      "language": "TypeScript",
+      "license": "MIT",
+      "pushed_at": "2026-10-02T22:41:48Z",
+      "verified_http_200": true
+    },
+    {
+      "repo": "anneheartrecord/anatomy-video",
+      "url": "https://github.com/anneheartrecord/anatomy-video",
+      "category": "Code-to-Film Editors, Virtual Clocks & Footage Editing MCPs",
+      "summary": "Deterministic virtual-clock pipeline for narrated technical and anatomy explainer films in code.",
+      "tags": [
+        "Virtual Clock",
+        "Explainers"
+      ],
+      "stars": 3,
+      "forks": 0,
+      "language": "JavaScript",
+      "license": "MIT",
+      "pushed_at": "2026-10-19T09:25:21Z",
+      "verified_http_200": true
+    },
+    {
+      "repo": "aifiredotco/awesome-claude-video-editing",
+      "url": "https://github.com/aifiredotco/awesome-claude-video-editing",
+      "category": "Code-to-Film Editors, Virtual Clocks & Footage Editing MCPs",
+      "summary": "Curated MCP servers, skills, and toolkits for letting Claude Code edit real camera footage.",
+      "tags": [
+        "Video Editing",
+        "MCP"
+      ],
+      "stars": 2,
+      "forks": 1,
+      "language": "JavaScript",
+      "license": "CC0-1.0",
+      "pushed_at": "2026-12-28T14:10:00Z",
+      "verified_http_200": true
+    },
+    {
+      "repo": "Demonbane18/veecut-studio",
+      "url": "https://github.com/Demonbane18/veecut-studio",
+      "category": "Code-to-Film Editors, Virtual Clocks & Footage Editing MCPs",
+      "summary": "Open-source Rust desktop video editor sharing one live timeline between human editors and coding agents.",
+      "tags": [
+        "Rust",
+        "Desktop Editor"
+      ],
+      "stars": 1,
+      "forks": 0,
+      "language": "Rust",
+      "license": "MIT",
+      "pushed_at": "2026-12-28T14:24:42Z",
+      "verified_http_200": true
+    },
+    {
+      "repo": "ThatAITechGuy/teleion-neural-scene-lab",
+      "url": "https://github.com/ThatAITechGuy/teleion-neural-scene-lab",
+      "category": "Open-Source Anti-Cartoon Cinema Engines & QA Guardrails",
+      "summary": "ARRI-Alexa / Kodak 2383 Real-CAD & 4K Photogrammetry Three.js r188 Cinema Studios + 6-Node Directed Anti-Cartoon Guarding Loop (`AP-R01`\u2013`AP-R16`).",
+      "tags": [
+        "Real CAD",
+        "Guard Graph",
+        "Three.js"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "language": "HTML",
+      "license": "Unspecified",
+      "pushed_at": "2026-12-28T01:29:01Z",
+      "verified_http_200": true
+    },
+    {
+      "repo": "ThatAITechGuy/teleion-research-and-templates-hub",
+      "url": "https://github.com/ThatAITechGuy/teleion-research-and-templates-hub",
+      "category": "Open-Source Anti-Cartoon Cinema Engines & QA Guardrails",
+      "summary": "Sanitized cinema QA & storytelling agent skills (`cinema-quality-and-antipatterns`, `real-reference-3d-fidelity-loop`, `any-to-story`) + Universal Variation Factory.",
+      "tags": [
+        "Skills",
+        "Storyboards",
+        "QA"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "license": "MIT",
+      "pushed_at": "2026-12-28T01:29:06Z",
+      "verified_http_200": true
+    },
+    {
+      "repo": "ThatAITechGuy/teleion-quadtree-hyperrealism",
+      "url": "https://github.com/ThatAITechGuy/teleion-quadtree-hyperrealism",
+      "category": "Open-Source Anti-Cartoon Cinema Engines & QA Guardrails",
+      "summary": "8-Stage Cinema Finishing, GPU LEADR micro-normal broadening, and Full-3D Animated Capstone renders.",
+      "tags": [
+        "LEADR",
+        "8-Stage Cinema"
+      ],
+      "stars": 0,
+      "forks": 0,
+      "language": "Python",
+      "license": "MIT",
+      "pushed_at": "2026-12-28T13:56:24Z",
+      "verified_http_200": true
+    }
+  ],
+  "prompts": [
+    {
+      "name": "Zero-After-Effects Remotion + Claude Code Product Launch Film",
+      "tags": [
+        "Remotion",
+        "Claude Code",
+        "Spring Physics",
+        "Kinetic Type"
+      ],
+      "prompt": "Scaffold a 30-second 1080p30 launch film in Remotion with Frame-0 visual pattern interrupt (0.0-1.2s, YAVG >= 25, zero fade-from-black bumper), critically damped spring transitions, tabular-nums live metrics, WCAG >= 7:1 headline scrims, and 5% broadcast title-safe margins. Layer procedural risers/impacts mastered to -14 LUFS / <= -1.0 dBTP (zero robotic TTS) and verify every scene via rendered PNG contact sheets before final H.264 +faststart encode."
+    },
+    {
+      "name": "Anti-Cartoon Real-Asset Three.js Cinema Sequence",
+      "tags": [
+        "Three.js r188",
+        "4K Photogrammetry",
+        "GTAO",
+        "Kodak 2383"
+      ],
+      "prompt": "Create a 4-shot telephoto (50mm-85mm) Three.js r188 cinema sequence grounded on real CC0 Poly Haven photogrammetry (.gltf) and scanned 2K PBR stacks (Albedo + Normal + Roughness + Displacement + 16x micro-normal LEADR). Use real 32-bit .hdr IBL, Hardware GTAOPass, planar wet reflections, and a Kodak 2383 film LUT. Reject any render whose OKLab chroma P90 > 0.15, Shannon entropy < 6.2 bits, or flat-blocky region ratio > 18%."
+    },
+    {
+      "name": "Interactive Scientific / Mechanical Virtual-Clock Explainer Video",
+      "tags": [
+        "Virtual Clock",
+        "Canvas/WebGL",
+        "Data Viz",
+        "Deterministic"
+      ],
+      "prompt": "Build a deterministic virtual-clock HTML5/WebGL explainer animation where every frame is addressable via window.__RENDER_AT(tSec) for zero-jitter headless Chromium frame capture. Pair crisp technical diagrams with real measured benchmarks, <= 2 lines per subtitle cue, and synchronized procedural foley hits."
+    }
+  ]
+}
